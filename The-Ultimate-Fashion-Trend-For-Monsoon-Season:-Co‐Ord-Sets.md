@@ -1,7 +1,7 @@
 During monsoon weather people experience difficulty in finding a suitable fashion balance between versatility and comfort. Being stylish should take backseat to comfort and practicality because uncertain weather conditions combined with damp roads and warm temperatures rule out most fashion choices. For womens [co-ords sets](https://www.wearspree.com/collections/co-ord-sets) now need to be present in every wardrobe for their versatile style and comfortable wear, provide an excellent combination of fashion and comfort that enables people to stay stylish while keeping themselves dry during monsoon weather.
 
 ## What Are Co-Ord Sets?
-[co-ords sets for women](https://img.freepik.com/free-photo/full-length-photo-elegant-stylish-woman-wearing-stylish-pantsuit-against-beige-wall_291650-1533.jpg?ga=GA1.1.344794456.1740058367&semt=ais_hybrid)
+![co-ords sets for women](https://img.freepik.com/free-photo/fashion-portrait-young-elegant-woman_1328-2735.jpg?ga=GA1.1.344794456.1740058367&semt=ais_hybrid)
 
 Devised to be worn collectively co-ord sets include two items which match as a unit consisting of top and bottom components. One can find these matching ensembles in multiple fashion styles including casual short and T-shirt combinations as well as official trouser and blouse pairings. Co-ords offer effortless dressing because they create matched outfits that provide a harmonized fashionable appearance. Every fashion enthusiast holds co-ord sets specially because they create perfect ensemble outfits for office use and casual social events.
 
